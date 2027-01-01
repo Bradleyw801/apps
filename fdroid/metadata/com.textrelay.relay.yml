@@ -6,7 +6,7 @@ WebSite: https://bradleyw801.github.io/apps/
 SourceCode: https://github.com/Bradleyw801/Paigr
 IssueTracker: https://github.com/Bradleyw801/Paigr/issues
 Name: Paigr Relay
-Summary: Sends this phone's texts, RCS included, to Paigr on your other phone
+Summary: Sends this phone's texts, RCS included, and its calls to your other phone
 Description: |
   Paigr Relay goes on the phone that has your SIM and Google Messages. Every
   text that phone gets goes to your inbox, where Paigr on your other phone
@@ -26,10 +26,17 @@ Description: |
   every minute, so Paigr can warn you if this phone drops off and ask it to
   reconnect.
 
-  If you're leaving this phone at home, there's a guide for that, including
-  how to forward your calls. You can link another phone or a browser with
-  Link a device, and if you reinstall Paigr Relay on the same phone it gets
-  back into your inbox by itself.
+  It can send your calls too. A call to this phone rings in Paigr on your
+  other phone, and the calls you make there go out from this phone's number.
+  Turn it on under Calls. That takes Android 12 or later and Shizuku, a free
+  app that lets Paigr Relay reach the sound of a call without root. A test
+  call plays your voice back to you, so you know it works on this phone. The
+  sound goes straight to your other phone, encrypted, or through a relay
+  server that can't hear it.
+
+  If you're leaving this phone at home, there's a guide for that. You can
+  link another phone or a browser with Link a device, and if you reinstall
+  Paigr Relay on the same phone it gets back into your inbox by itself.
 
   Turn on SMS fallback and replies can still go out when Messages has
   nothing to reply to, and texts to a new number start as SMS from this

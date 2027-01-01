@@ -1,0 +1,3 @@
+Calls. Calls to your number ring here, and the ones you make go out from it, through the phone with your SIM. This phone only needs data or Wi-Fi.
+
+Turn them on in Paigr Relay 1.6.0 first, under Calls. You get mute, hold, a keypad, a second call, merging, headsets, a list of calls, and a switch to use this phone's own Phone app instead.

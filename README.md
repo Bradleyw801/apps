@@ -18,8 +18,8 @@ The install page has the QR code: https://bradleyw801.github.io/apps/
 | RetroArch for Slickrock | `com.bradwhite.slickrock.retroarch` | The RetroArch build Slickrock Station runs, with a few input patches |
 | Twyn Keyboard | `com.bradwhite.twyn` | A predictive keyboard for any device, built for real keys and small screens |
 | Twyn Dansk, Deutsch, Español, Français, Português | `com.bradwhite.twyn.lang.da`, `.de`, `.es`, `.fr`, `.pt` | Twyn's languages past English, one download each, with no code: Twyn reads the words from them |
-| Paigr Relay | `com.textrelay.relay` | Sends the texts from the phone with your SIM to your Paigr inbox |
-| Paigr | `com.textrelay.texts` | Reads and answers those texts on another phone |
+| Paigr Relay | `com.textrelay.relay` | Sends the texts and calls from the phone with your SIM to your Paigr inbox |
+| Paigr | `com.textrelay.texts` | Reads and answers those texts, and makes and takes those calls, on another phone |
 
 If you'd rather skip F-Droid, each app's current build is also on the install page under its name:
 `Slickrock-Station.apk`, `RetroArch-for-Slickrock.apk`, `Twyn-Keyboard.apk`, `Paigr-Relay.apk` and `Paigr.apk`, and

@@ -6,13 +6,21 @@ WebSite: https://bradleyw801.github.io/apps/
 SourceCode: https://github.com/Bradleyw801/Paigr
 IssueTracker: https://github.com/Bradleyw801/Paigr/issues
 Name: Paigr
-Summary: Read and answer your texts, RCS included, on any Android phone
+Summary: Your texts, RCS included, and your calls on any Android phone
 Description: |
   Paigr is where you read and answer your texts. It runs on the phone you
   carry, which can be any Android phone, even one with no Google services.
   Paigr Relay, on the phone with your SIM, sends it every conversation,
   including group chats and full-size pictures, and your replies go out from
   your real number.
+
+  It makes and takes calls too. A call to your number rings here, over the
+  lock screen, and the calls you make go out from your number through the
+  phone with your SIM. This phone only needs data or Wi-Fi. You get mute,
+  hold, a keypad, a second call, merging, headsets and a list of your calls.
+  If you'd rather have them in this phone's own Phone app, there's a switch
+  for that. Calls are off until you turn them on in Paigr Relay. Emergency
+  calls don't go through Paigr. They stay with this phone's own dialer.
 
   It's a native app made for small screens. It opens fast with the texts it
   already has, and it works with touch or with a keypad's arrows and OK.
