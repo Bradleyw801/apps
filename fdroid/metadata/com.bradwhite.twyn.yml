@@ -11,9 +11,10 @@ Description: |
   and it works just as well with keys on the screen.
 
   On a keypad, whether it has two letters on each key or is a T9 phone's
-  2 to 9, press each key once and the word you meant is in the field by
-  the time you finish it. Space keeps it. If it picked another word, tap
-  the one you want, or step through them with *.
+  2 to 9, press each key once and the word you meant is first in the
+  strip by the time you finish it, even if you missed a key, pressed one
+  twice or hit the one next to it. Space types it. If it picked another
+  word, tap the one you want, or step through them with *.
 
   On a full keyboard, what you type stays as typed. The strip offers the
   word, a correction or the rest of it, and Space takes the one in the
@@ -25,6 +26,12 @@ Description: |
 
   It picks words from what you wrote before, learns your words and
   suggests the next one. Open it once after installing to turn it on.
+
+  Voice typing uses the phone's own speech recognition. Or turn on
+  offline voice typing in Settings: download its English model once
+  (142 MB) and Twyn listens on the phone itself, with nothing sent
+  anywhere. That download is the only thing Twyn ever uses the internet
+  for.
 
   It types in English. For Danish, German, Spanish, French or Portuguese,
   install that language from here too (Twyn Dansk, Twyn Deutsch, Twyn
