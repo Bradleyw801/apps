@@ -1,3 +1,0 @@
-Calls. This phone's calls can ring in Paigr on your other phones and browsers, and go out from there on this number.
-
-Turn it on under Calls. It takes Android 12 or later, Shizuku, and a short test that plays your voice back to you. Paigr needs 1.7.0 on your other phone.
